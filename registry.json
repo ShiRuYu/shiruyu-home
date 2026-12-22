@@ -5,7 +5,7 @@
       "id": "blog",
       "name": "个人博客",
       "branch": "blog",
-      "commit": "e0afe364a659190d966349ff33c2dd1d4abb561e",
+      "commit": "ac0c62bcbb7ec9d0a17ea4e93037fb2101a11fc5",
       "desc": "技术笔记与踩坑记录",
       "icon": "✍️"
     },
